@@ -1,0 +1,41 @@
+name: Publish SK 2
+on:
+  push:
+    branches: ['sk2/*/*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference='Stop'
+          if ($env:GITHUB_REF_NAME -cnotmatch '^sk2/([1-9][0-9]{6,8})/(0\.13-test\.[1-9][0-9]{0,5})$') {throw 'Branch'}
+          $b=$Matches[1];$v=$Matches[2]
+          if ([int]$b -le 4263658){throw 'Version'}
+          $file="ANIIMO-SK-$v-build-$b-UPDATE.zip"
+          Add-Type -AssemblyName System.IO.Compression.FileSystem
+          $z=[IO.Compression.ZipFile]::OpenRead((Resolve-Path $file).Path)
+          function ReadEntry($n){
+            $m=New-Object IO.MemoryStream
+            $z.GetEntry($n).Open().CopyTo($m)
+            return ,$m.ToArray()
+          }
+          if ($z.Entries.Count -ne 3){throw 'ZIP'}
+          $rsa=New-Object Security.Cryptography.RSACryptoServiceProvider
+          $rsa.FromXmlString('<RSAKeyValue><Modulus>3IIuXn4kg2VoE0IJ44gQxQ/QtbZN7Ah8AR6gCJDzaoSghNjbo7oQDNHwI32h0uPNzPIh3OZGcWz2UhWA6UIM0ru2zevBjCiNXfiuQcAjhF5Nog0FjYFTeQPuv7UNrZecxgm4E4RuUdxNTzP+4TZ7VH/423go6WO31tKQeLc8jmNFOi2ABPvAM7NbBX1ot+T033MqjyVzJZScWN9AtMH/JuicIcXeCEUX2Ip3EUqKmhEI7lFkq7T2xyxW5A+Zox165aw9XKQk1DbkO7Khzh8eb+xrJ7oQgAX0nn3WXTf3TXF/vYJVFJZ+ME8/r/jMwNdmCWf0kGBHvcMOJnK/s7W8uPVz0/aWD5wd+qx6dnvZcIC9nqxzCUfWPMsKBH3SyGDK/S0ZiPzk47LVljR3vfY9m47KrXu/xe3qT0Oeoeou6aO3J1Vgtgl/pGe1BX+wlmI3U2VzAcWa0AGzmzWMUDHAteVmiO7/VBIQpKv3FaScv1r5Odqf3CoQUTsf3du6PxhJ</Modulus><Exponent>AQAB</Exponent></RSAKeyValue>')
+          $b=ReadEntry release.json
+          if (!$rsa.VerifyData($b,'SHA256',(ReadEntry release.sig))){throw 'Signature'}
+          $meta=[Text.Encoding]::UTF8.GetString($b).TrimStart([char]65279) | ConvertFrom-Json
+          $sum=[BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash($z.GetEntry('package.zip').Open())).Replace('-','')
+          $z.Dispose()
+          if ($meta.version -cne $v -or $meta.build -ne $b -or $meta.records -lt 50000 -or $meta.records -gt 500000 -or $meta.language -ne 'sk' -or $sum -ne $meta.packageSHA256){throw 'Manifest'}
+          $hash=[BitConverter]::ToString([Security.Cryptography.SHA256]::Create().ComputeHash([IO.File]::ReadAllBytes((Resolve-Path $file).Path))).Replace('-','')
+          "$hash  $file" | Set-Content SHA256SUMS.txt -Encoding ascii
+          gh release create "sk-$v-build-$b" $file SHA256SUMS.txt --prerelease --target $env:GITHUB_SHA --title "ANIIMO SK $v | $b" --notes "Komunitná slovenčina pre build $b. Použi SK Installer 2.0 alebo v ňom otvor UPDATE.zip. SHA-256 $hash"
