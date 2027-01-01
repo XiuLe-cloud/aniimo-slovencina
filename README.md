@@ -16,14 +16,14 @@ Ak používaš starší Installer 1.5, stiahni si raz [opravený Installer 1.5](
 
 ### Installer 2.0 TEST
 
-**[Stiahnuť Installer 2.0 TEST](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.2-build-4263658/SK-Installer-2.0-TEST.exe)** · [SK 0.13-test.2 a kontrolné súčty](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/tag/sk-0.13-test.2-build-4263658)
+**[Stiahnuť Installer 2.0 TEST](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.2-build-4263658/SK-Installer-2.0-TEST.exe)** · [SK 0.13-test.3 a kontrolné súčty](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/tag/sk-0.13-test.3-build-4263658)
 
 1. Ukonči ANIIMO aj Steam. Spusti EXE vo Windows a vyber priečinok hry.
 2. Klikni na **Skontrolovať aktualizácie**. Inštalátor vyhľadá podpísaný balík pre tvoj build.
-3. Po overení vyber **Nainštalovať SK**. Ak online kontrola zlyhá, stiahni [UPDATE.zip](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.2-build-4263658/ANIIMO-SK-0.13-test.2-build-4263658-UPDATE.zip) a zvoľ **Otvoriť UPDATE.zip**. Balík nerozbaľuj.
+3. Po overení vyber **Nainštalovať SK**. Ak online kontrola zlyhá, stiahni [UPDATE.zip](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.3-build-4263658/ANIIMO-SK-0.13-test.3-build-4263658-UPDATE.zip) a zvoľ **Otvoriť UPDATE.zip**. Balík nerozbaľuj.
 4. Na návrat k originálu pred aktualizáciou hry zvoľ **Obnoviť angličtinu**. Ak sa zápis prerušil, použi **Obnoviť transakciu**.
 
-Preklad je čiastočný. Oproti SK 0.13-test.1 je opravených 2 706 označení hovoriaceho z „Lie“ na „Ja“. EXE nemá podpis Windows Authenticode. Podpis aktualizačného ZIP kontroluje inštalátor. [Ďalšie vydania a podporované buildy](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/)
+Preklad je čiastočný. SK 0.13-test.3 prináša 1 166 zmien oproti test.2 vďaka práci Scarrss. V pôvodnom Installeri 2.0 TEST alebo 1.5 Online zvoľ **Skontrolovať aktualizácie**. EXE nemá podpis Windows Authenticode. Podpis aktualizačného ZIP kontroluje inštalátor. [Ďalšie vydania a podporované buildy](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/)
 
 ## Staršie vydania a čeština
 
