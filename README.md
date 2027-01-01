@@ -3,7 +3,25 @@
 Bezplatný **neoficiálny komunitný preklad** ANIIMO do slovenčiny a češtiny.
 Projekt nie je oficiálnou lokalizáciou vývojárov ani vydavateľa a nevystupuje v ich mene. Názov ANIIMO, herný obsah a značky patria príslušným vlastníkom. Toto vyhlásenie nepredstavuje potvrdenie ich schválenia projektu ani otvorenú licenciu k herným assetom.
 
-## Čo stiahnuť
+## Slovenčina pre build 4263658
+
+**[Stiahnuť Installer 2.0 TEST](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.1-build-4263658/SK-Installer-2.0-TEST.exe)** · [SK 0.13-test.1 a kontrolné súčty](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/tag/sk-0.13-test.1-build-4263658)
+
+1. Ukonči ANIIMO aj Steam. Spusti EXE vo Windows a vyber priečinok hry.
+2. Klikni na **Skontrolovať aktualizácie**. Inštalátor vyhľadá podpísaný balík pre tvoj build.
+3. Po overení vyber **Nainštalovať SK**. Ak online kontrola zlyhá, stiahni [UPDATE.zip](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.1-build-4263658/ANIIMO-SK-0.13-test.1-build-4263658-UPDATE.zip) a zvoľ **Otvoriť UPDATE.zip**. Balík nerozbaľuj.
+4. Na návrat k originálu pred aktualizáciou hry zvoľ **Obnoviť angličtinu**. Ak sa zápis prerušil, použi **Obnoviť transakciu**.
+
+Preklad je čiastočný. Toto testovacie vydanie obsahuje 484 opráv oproti SK 0.12-test.1. EXE nemá podpis Windows Authenticode. Podpis aktualizačného ZIP kontroluje inštalátor. [Ďalšie vydania a podporované buildy](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/)
+
+## Staršie vydania a čeština
+
+Nasledujúci návod platí pre Installer 1.5 a starší build 3746914. Pre build 4263658 použi slovenský inštalátor uvedený vyššie.
+
+<details>
+<summary>Archív inštalácie CZ/SK pre build 3746914</summary>
+
+### Čo stiahnuť
 
 **[Stiahnuť Installer 1.5 – čeština aj slovenčina](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/installer-1.5-build-3746914-test.1/ANIIMO-Localization-Installer-1.5.exe)**
 
@@ -74,6 +92,8 @@ EXE nie je podpísané certifikátom Windows. SHA-256 nájdeš v `SHA256SUMS.txt
 - [`qa/RELEASE_1.5_3746914.md`](qa/RELEASE_1.5_3746914.md): overenie aktuálneho vydania.
 
 Staršie zdroje v `installer/`, `package/` a pôvodné build skripty dokumentujú staršie vydania; nie sú návodom na zostavenie nového EXE 1.5. Autoritatívny binárny súbor tohto vydania je v Releases. Exporty JSON sa ručne do hry nekopírujú.
+
+</details>
 
 ## Hlásenie chýb
 
