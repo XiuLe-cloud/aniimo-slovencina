@@ -10,14 +10,20 @@ Projekt nie je oficiálnou lokalizáciou vývojárov ani vydavateľa a nevystupu
 
 ## Slovenčina pre build 4263658
 
-**[Stiahnuť Installer 2.0 TEST](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.1-build-4263658/SK-Installer-2.0-TEST.exe)** · [SK 0.13-test.1 a kontrolné súčty](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/tag/sk-0.13-test.1-build-4263658)
+### Installer 1.5 s online aktualizáciami pre build 4263658
+
+Ak používaš starší Installer 1.5, stiahni si raz [opravený Installer 1.5](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.2-build-4263658/ANIIMO-SK-Installer-1.5-online-4263658.exe). Obsahuje SK 0.13-test.2. V časti aktualizácií vyber **Skontrolovať aktualizácie** a pri novšej verzii **Stiahnuť a nainštalovať SK**. Platí pre rad SK 0.13-test a build 4263658. EXE nemá podpis Windows. [SHA-256 pre 1.5](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.2-build-4263658/SHA256-Installer-1.5.txt)
+
+### Installer 2.0 TEST
+
+**[Stiahnuť Installer 2.0 TEST](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.2-build-4263658/SK-Installer-2.0-TEST.exe)** · [SK 0.13-test.2 a kontrolné súčty](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/tag/sk-0.13-test.2-build-4263658)
 
 1. Ukonči ANIIMO aj Steam. Spusti EXE vo Windows a vyber priečinok hry.
 2. Klikni na **Skontrolovať aktualizácie**. Inštalátor vyhľadá podpísaný balík pre tvoj build.
-3. Po overení vyber **Nainštalovať SK**. Ak online kontrola zlyhá, stiahni [UPDATE.zip](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.1-build-4263658/ANIIMO-SK-0.13-test.1-build-4263658-UPDATE.zip) a zvoľ **Otvoriť UPDATE.zip**. Balík nerozbaľuj.
+3. Po overení vyber **Nainštalovať SK**. Ak online kontrola zlyhá, stiahni [UPDATE.zip](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.2-build-4263658/ANIIMO-SK-0.13-test.2-build-4263658-UPDATE.zip) a zvoľ **Otvoriť UPDATE.zip**. Balík nerozbaľuj.
 4. Na návrat k originálu pred aktualizáciou hry zvoľ **Obnoviť angličtinu**. Ak sa zápis prerušil, použi **Obnoviť transakciu**.
 
-Preklad je čiastočný. Toto testovacie vydanie obsahuje 484 opráv oproti SK 0.12-test.1. EXE nemá podpis Windows Authenticode. Podpis aktualizačného ZIP kontroluje inštalátor. [Ďalšie vydania a podporované buildy](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/)
+Preklad je čiastočný. Oproti SK 0.13-test.1 je opravených 2 706 označení hovoriaceho z „Lie“ na „Ja“. EXE nemá podpis Windows Authenticode. Podpis aktualizačného ZIP kontroluje inštalátor. [Ďalšie vydania a podporované buildy](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/)
 
 ## Staršie vydania a čeština
 
