@@ -3,6 +3,11 @@
 Bezplatný **neoficiálny komunitný preklad** ANIIMO do slovenčiny a češtiny.
 Projekt nie je oficiálnou lokalizáciou vývojárov ani vydavateľa a nevystupuje v ich mene. Názov ANIIMO, herný obsah a značky patria príslušným vlastníkom. Toto vyhlásenie nepredstavuje potvrdenie ich schválenia projektu ani otvorenú licenciu k herným assetom.
 
+## Tím slovenského prekladu
+
+- [Xiu_Le](https://github.com/XiuLe-cloud) – správca projektu a prekladateľ
+- [Scarrss](https://github.com/Scarrss) – prekladateľka a korektorka slovenčiny
+
 ## Slovenčina pre build 4263658
 
 **[Stiahnuť Installer 2.0 TEST](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/download/sk-0.13-test.1-build-4263658/SK-Installer-2.0-TEST.exe)** · [SK 0.13-test.1 a kontrolné súčty](https://github.com/XiuLe-cloud/aniimo-slovencina/releases/tag/sk-0.13-test.1-build-4263658)
